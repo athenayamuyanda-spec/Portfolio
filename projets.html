@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projets – Athena</title>
+  <meta name="description" content="Les projets d’Athena : web, graphisme, vidéo, UX/UI et expo.">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Archivo:wght@400;600;800&family=Permanent+Marker&family=Space+Mono:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-projets">
+
+  <header class="nav">
+    <a class="nav-logo" href="index.html">ATHENA.</a>
+    <nav class="nav-liens" aria-label="Navigation principale">
+      <a href="projets.html" aria-current="page">Projets</a>
+      <a href="a-propos.html">À propos</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- EN-TÊTE -->
+    <section class="conteneur entete-page">
+      <p class="kicker">DOSSIER DE MISSIONS</p>
+      <h1 class="titre-page">MES PROJETS</h1>
+      <p class="ligne-surlignee">Chaque projet est une <mark>mission</mark> <mark class="m-cyan">réussie</mark> (ou presque).</p>
+    </section>
+
+    <!-- FILTRES : les compteurs sont calculés par script.js -->
+    <div class="conteneur filtres" role="group" aria-label="Filtrer les projets">
+      <span class="filtres-label">Filtrer :</span>
+      <button class="filtre" type="button" data-filtre="tout" aria-pressed="true">Tout <span class="compteur"></span></button>
+      <button class="filtre" type="button" data-filtre="web" aria-pressed="false">Web <span class="compteur"></span></button>
+      <button class="filtre" type="button" data-filtre="graphisme" aria-pressed="false">Graphisme <span class="compteur"></span></button>
+      <button class="filtre" type="button" data-filtre="video" aria-pressed="false">Vidéo &amp; anim <span class="compteur"></span></button>
+      <button class="filtre" type="button" data-filtre="uxui" aria-pressed="false">UX / UI <span class="compteur"></span></button>
+      <button class="filtre" type="button" data-filtre="expo" aria-pressed="false">Expo <span class="compteur"></span></button>
+    </div>
+
+    <!-- GRILLE : duplique un <article> pour ajouter un projet -->
+    <section class="conteneur grille-projets" aria-live="polite">
+      <article class="carte projet" data-cat="graphisme">
+        <div class="visuel"><div class="trame" aria-hidden="true"></div><span class="numero">01</span><span class="tag">SAÉ 301 · Graphisme</span></div>
+        <div class="carte-texte">
+          <div class="titre-annee"><h3>FEED INSTA</h3><span>2026</span></div>
+          <p>Concept de feed Instagram pour une marque de citrons bio : DA, mockup et textes.</p>
+          <div class="bas-carte"><a class="btn-mission" href="#">Voir la mission →</a><span class="badge">✓ Accomplie</span></div>
+        </div>
+      </article>
+      <article class="carte projet" data-cat="web">
+        <div class="visuel"><div class="trame" aria-hidden="true"></div><span class="numero">02</span><span class="tag">Web · Ajax / PHP</span></div>
+        <div class="carte-texte">
+          <div class="titre-annee"><h3>SIÈGE GOURMAND</h3><span>2026</span></div>
+          <p>Jeu à deux joueurs dans un village : habitants, bâtiments et tours de jeu en Ajax.</p>
+          <div class="bas-carte"><a class="btn-mission" href="#">Voir la mission →</a><span class="badge">✓ Accomplie</span></div>
+        </div>
+      </article>
+      <article class="carte projet" data-cat="web">
+        <div class="visuel"><div class="trame" aria-hidden="true"></div><span class="numero">03</span><span class="tag">Web · Bootstrap</span></div>
+        <div class="carte-texte">
+          <div class="titre-annee"><h3>STUDIO HORIZON</h3><span>2026</span></div>
+          <p>Landing page pour un studio de photographie urbaine, validée W3C et accessible.</p>
+          <div class="bas-carte"><a class="btn-mission" href="#">Voir la mission →</a><span class="badge">✓ Accomplie</span></div>
+        </div>
+      </article>
+      <article class="carte projet" data-cat="video">
+        <div class="visuel"><div class="trame" aria-hidden="true"></div><span class="numero">04</span><span class="tag">Vidéo &amp; anim · Image par image</span></div>
+        <div class="carte-texte">
+          <div class="titre-annee"><h3>LA FLEUR QUI S’OUVRE</h3><span>2026</span></div>
+          <p>Animation en boucle autour du logo MMI pour les portes ouvertes, en réalité augmentée.</p>
+          <div class="bas-carte"><a class="btn-mission" href="#">Voir la mission →</a><span class="badge">✓ Accomplie</span></div>
+        </div>
+      </article>
+      <article class="carte projet" data-cat="expo">
+        <div class="visuel"><div class="trame" aria-hidden="true"></div><span class="numero">05</span><span class="tag">Expo · MuAM 2320</span></div>
+        <div class="carte-texte">
+          <div class="titre-annee"><h3>QUI RÉGULAIT QUI ?</h3><span>2026</span></div>
+          <p>Expo fictive sur les rapports humain/machine, avec bracelet QR pour le public.</p>
+          <div class="bas-carte"><a class="btn-mission" href="#">Voir la mission →</a><span class="badge">✓ Accomplie</span></div>
+        </div>
+      </article>
+      <article class="carte projet" data-cat="uxui">
+        <div class="visuel"><div class="trame" aria-hidden="true"></div><span class="numero">06</span><span class="tag">UX / UI · Figma</span></div>
+        <div class="carte-texte">
+          <div class="titre-annee"><h3>CAMPUS CULTURE</h3><span>2026</span></div>
+          <p>User flow et wireframes d’un parcours de réservation d’ateliers culturels.</p>
+          <div class="bas-carte"><a class="btn-mission" href="#">Voir la mission →</a><span class="badge">✓ Accomplie</span></div>
+        </div>
+      </article>
+    </section>
+
+    <!-- BANDEAU MULTIVERS -->
+    <section class="bandeau-multivers">
+      <div class="conteneur teaser-grille">
+        <p class="caption caption-grande">MEANWHILE IN ANOTHER UNIVERSE…</p>
+        <a class="btn-sims" href="a-propos.html"><span class="pastille"></span>Découvrir ma vie hors écran →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact">
+    <div class="conteneur footer-grille">
+      <a class="footer-logo" href="index.html">ATHENA.</a>
+      <p class="footer-liens">
+        <a href="#">Instagram</a> · <a href="#">LinkedIn</a> · <a href="#">Behance</a> · <a href="mailto:ton@email.fr">Mail</a>
+      </p>
+      <p class="footer-copy">© 2026 — Terre-MMI</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>À propos – Athena</title>
+  <meta name="description" content="Meanwhile in another universe… La fiche perso d’Athena : traits, compétences et passions.">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Archivo:wght@400;600;800&family=Permanent+Marker&family=Space+Mono:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-apropos">
+
+  <!-- Icônes réutilisées sur la page -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7.1L12 17.3 5.8 21l1.6-7.1L2 9.2l7.1-.6z"/></symbol>
+    <symbol id="i-spider" viewBox="0 0 24 24"><ellipse cx="12" cy="13" rx="3.2" ry="4.6"/><circle cx="12" cy="7" r="2.2"/><path d="M9 11 3 8M9 13H2M9 15l-6 4M15 11l6-3M15 13h7M15 15l6 4" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round"/></symbol>
+    <symbol id="i-question" viewBox="0 0 24 24"><path d="M8.5 8.5a3.5 3.5 0 1 1 5.2 3c-1.1.7-1.7 1.4-1.7 2.8" stroke="currentColor" stroke-width="2.6" fill="none" stroke-linecap="round"/><circle cx="12" cy="19" r="1.7"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-nail" viewBox="0 0 24 24"><path d="M7 22V11a5 5 0 0 1 10 0v11z"/><path d="M9.5 11a2.5 2.5 0 0 1 5 0v4h-5z" fill="#fff" opacity=".55"/></symbol>
+    <symbol id="i-scissors" viewBox="0 0 24 24"><circle cx="6" cy="18" r="3" stroke="currentColor" stroke-width="2" fill="none"/><circle cx="18" cy="18" r="3" stroke="currentColor" stroke-width="2" fill="none"/><path d="M8 16 19 3M16 16 5 3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></symbol>
+  </svg>
+
+  <header class="nav">
+    <a class="nav-logo" href="index.html">ATHENA.</a>
+    <nav class="nav-liens" aria-label="Navigation principale">
+      <a href="projets.html">Projets</a>
+      <a href="a-propos.html" aria-current="page">À propos</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero hero-apropos">
+      <div class="trame trame-hero" aria-hidden="true"></div>
+      <div class="trame trame-coin" aria-hidden="true"></div>
+      <div class="conteneur hero-grille">
+        <div class="hero-texte">
+          <p class="caption caption-grande">MEANWHILE IN ANOTHER UNIVERSE…</p>
+          <h1 class="titre-apropos">QUI EST<br>ATHENA&nbsp;?</h1>
+          <p class="bulle-intro">Quand je ne suis pas sur Figma ou dans mon code, je vis une autre vie. Voici ma fiche perso : mes traits, mes jauges et tout ce qui me passionne en dehors du multivers MMI.</p>
+        </div>
+
+        <div class="hero-visuel">
+          <!-- Fenêtre « Créer un perso » -->
+          <div class="fenetre carte-perso">
+            <div class="barre-fenetre">
+              <span>CRÉER UN PERSO — TERRE-MMI</span>
+              <span class="boutons-fenetre" aria-hidden="true"><i></i><i></i></span>
+            </div>
+            <div class="photo-perso">
+              <div class="trame" aria-hidden="true"></div>
+              <!-- Remplace par : <img src="images/athena-detouree.png" alt="Portrait d’Athena"> -->
+              <p class="placeholder">Ta photo ici (détourée, fond transparent)</p>
+            </div>
+            <dl class="infos-perso">
+              <div><dt>Univers</dt><dd>Terre-MMI (Vélizy)</dd></div>
+              <div><dt>Classe</dt><dd>BUT MMI · 2e année</dd></div>
+              <div><dt>Aspiration</dt><dd>Designer multimédia</dd></div>
+            </dl>
+          </div>
+
+          <!-- Badge « Hello my name is » -->
+          <div class="badge-hello" aria-hidden="true">
+            <p class="hello">HELLO<span>my name is</span></p>
+            <p class="hello-nom">Athena</p>
+          </div>
+
+          <!-- Menu d’interactions (façon jeu de simulation) -->
+          <ul class="interactions">
+            <li><a class="btn-sims" href="#fiche"><span class="pastille"></span>Parler design</a></li>
+            <li><a class="btn-sims" href="#univers"><span class="pastille"></span>Voir ses passions</a></li>
+            <li><a class="btn-sims" href="mailto:ton@email.fr"><span class="pastille"></span>Lui écrire</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- PANNEAU 01 — FICHE PERSO -->
+    <section class="section conteneur fiche" id="fiche">
+      <div class="traits">
+        <p class="kicker">PANNEAU 01</p>
+        <h2 class="titre-section">MES TRAITS</h2>
+        <p class="texte-intro">Comme dans un jeu de simulation, chaque perso a ses traits. Voici les miens.</p>
+        <ul class="grille-traits">
+          <li class="trait"><span class="icone"><svg width="26" height="26"><use href="#i-star"/></svg></span>Créative</li>
+          <li class="trait"><span class="icone"><svg width="26" height="26"><use href="#i-spider"/></svg></span>Fan de Spider-Man</li>
+          <li class="trait"><span class="icone"><svg width="26" height="26"><use href="#i-question"/></svg></span>Curieuse</li>
+          <li class="trait"><span class="icone"><svg width="26" height="26"><use href="#i-check"/></svg></span>Perfectionniste</li>
+        </ul>
+        <p class="moodlet"><span class="pastille"></span>Humeur : Inspirée (+3) — vient de finir une maquette</p>
+      </div>
+
+      <div class="fenetre competences">
+        <div class="barre-fenetre barre-competences">
+          <h3>COMPÉTENCES</h3>
+          <div class="onglets" role="group" aria-label="Type de compétences">
+            <button class="onglet" type="button" data-onglet="pro" aria-pressed="true">Pro</button>
+            <button class="onglet" type="button" data-onglet="perso" aria-pressed="false">Perso</button>
+          </div>
+        </div>
+        <!-- data-niveau = nombre de cases remplies sur 10 -->
+        <ul class="jauges">
+          <li class="jauge" data-type="pro">
+            <div class="jauge-libelles"><p><strong>Design graphique</strong> <span>Photoshop · Illustrator · InDesign</span></p><span class="niveau">Niv. 8/10</span></div>
+            <div class="segments" data-niveau="8"></div>
+          </li>
+          <li class="jauge" data-type="pro">
+            <div class="jauge-libelles"><p><strong>Développement web</strong> <span>HTML · CSS · JS · PHP/MySQL</span></p><span class="niveau">Niv. 7/10</span></div>
+            <div class="segments" data-niveau="7"></div>
+          </li>
+          <li class="jauge" data-type="pro">
+            <div class="jauge-libelles"><p><strong>Montage vidéo</strong> <span>DaVinci Resolve</span></p><span class="niveau">Niv. 6/10</span></div>
+            <div class="segments" data-niveau="6"></div>
+          </li>
+          <li class="jauge" data-type="pro">
+            <div class="jauge-libelles"><p><strong>3D</strong> <span>Blender</span></p><span class="niveau">Niv. 5/10</span></div>
+            <div class="segments" data-niveau="5"></div>
+          </li>
+          <li class="jauge" data-type="perso">
+            <div class="jauge-libelles"><p><strong>Nail art</strong> <span>Passion perso</span></p><span class="niveau">Niv. 7/10</span></div>
+            <div class="segments" data-niveau="7"></div>
+          </li>
+          <li class="jauge" data-type="perso">
+            <div class="jauge-libelles"><p><strong>Coiffure</strong> <span>Passion perso</span></p><span class="niveau">Niv. 6/10</span></div>
+            <div class="segments" data-niveau="6"></div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- PANNEAU 02 — MES AUTRES UNIVERS -->
+    <section class="section conteneur" id="univers">
+      <p class="kicker">PANNEAU 02</p>
+      <h2 class="titre-section">MES AUTRES UNIVERS</h2>
+      <p class="texte-intro">Chaque passion est une Terre parallèle. Clique sur une case pour voyager.</p>
+
+      <div class="cases-bd">
+        <article class="carte case-bd">
+          <div class="visuel"><div class="trame" aria-hidden="true"></div><span class="etiquette">TERRE-1610</span>
+            <span class="pastille-icone"><svg width="60" height="60"><use href="#i-nail"/></svg></span></div>
+          <div class="carte-texte">
+            <h3>NAIL ART</h3>
+            <p>Mes ongles sont mon plus petit canevas. Motifs, couleurs, essais ratés : tout y passe.</p>
+            <a class="btn-mission" href="#">Voyager →</a>
+          </div>
+        </article>
+        <article class="carte case-bd">
+          <div class="visuel"><div class="trame" aria-hidden="true"></div><span class="etiquette">TERRE-65</span>
+            <span class="pastille-icone"><svg width="60" height="60"><use href="#i-scissors"/></svg></span></div>
+          <div class="carte-texte">
+            <h3>COIFFURE</h3>
+            <p>Tresses, coupes, couleurs… J'adore transformer une tête comme on retouche une image.</p>
+            <a class="btn-mission" href="#">Voyager →</a>
+          </div>
+        </article>
+        <article class="carte case-bd">
+          <div class="visuel"><div class="trame" aria-hidden="true"></div><span class="etiquette">TERRE-616</span>
+            <span class="pastille-icone"><svg width="60" height="60"><use href="#i-spider"/></svg></span></div>
+          <div class="carte-texte">
+            <h3>COMICS &amp; SPIDER-VERSE</h3>
+            <p>Mon héros préféré, et la raison de tout ce site.</p>
+            <a class="btn-mission" href="#">Voyager →</a>
+          </div>
+        </article>
+        <article class="carte case-bd">
+          <div class="visuel"><div class="trame" aria-hidden="true"></div><span class="etiquette">TERRE-???</span>
+            <span class="pastille-icone"><svg width="60" height="60"><use href="#i-plus"/></svg></span></div>
+          <div class="carte-texte">
+            <h3>TA PASSION ICI</h3>
+            <p>Remplace cette case par une autre passion : musique, jeux vidéo, cuisine…</p>
+            <a class="btn-mission" href="#">Voyager →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- FIN DE TRANSMISSION -->
+    <section class="fin" id="contact">
+      <div class="conteneur fin-grille">
+        <div>
+          <h2 class="titre-fin">ENVIE DE CROISER MON UNIVERS&nbsp;?</h2>
+          <p class="fin-texte">Stage, alternance ou simple collab : je réponds plus vite qu’un Spider-Sense.</p>
+        </div>
+        <ul class="interactions interactions-fin">
+          <li><a class="btn-sims" href="mailto:ton@email.fr"><span class="pastille"></span>Lui écrire</a></li>
+          <li><a class="btn-sims" href="projets.html"><span class="pastille"></span>Voir les projets</a></li>
+          <li><a class="btn-sims" href="cv.pdf" download><span class="pastille"></span>Télécharger le CV</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
