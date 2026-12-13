@@ -4,99 +4,151 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Athena – Portfolio</title>
-  <meta name="description" content="Portfolio d’Athena, étudiante en BUT MMI : web, design graphique et création visuelle.">
-  <!-- Le rideau ne s’active que si le JavaScript fonctionne -->
-  <script>document.documentElement.classList.add('js');</script>
+  <meta name="description" content="Portfolio d’Athena, étudiante en BUT MMI à Vélizy : web, graphisme, vidéo et 3D.">
+  <script>
+    document.documentElement.classList.add('js');
+    // Le rideau ne s’affiche qu’une fois par visite
+    try { if (sessionStorage.getItem('rideauVu') || matchMedia('(prefers-reduced-motion: reduce)').matches)
+      document.documentElement.classList.add('deja-vu'); } catch (e) {}
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=DM+Mono:wght@500&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Archivo:wght@400;600;800&family=Permanent+Marker&family=Space+Mono:wght@700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
-<body class="charge">
+<body class="page-accueil">
 
-  <!-- RIDEAU DE CHARGEMENT -->
-  <div class="rideau" id="rideau">
-    <div class="pan gauche" aria-hidden="true"></div>
-    <div class="pan droite" aria-hidden="true"></div>
-    <img class="sceau" src="images/logo.png" alt="">
-    <div class="compteur" id="compteur" aria-hidden="true">000</div>
-    <button class="tirer" id="tirer" type="button" aria-label="Ouvrir le rideau" hidden>TIRER</button>
+  <!-- 01 — CHARGEMENT (RIDEAU) -->
+  <div class="rideau" id="rideau" aria-hidden="true">
+    <div class="pan gauche"></div>
+    <div class="pan droite"></div>
+    <div class="chargement">
+      <svg class="plumbob" viewBox="0 0 70 120" width="70" height="120">
+        <polygon points="35,0 70,48 35,120 0,48" fill="#39D353" stroke="#14110F" stroke-width="3"/>
+        <polygon points="35,0 46,48 35,120 24,48" fill="#8BF08F" opacity=".7"/>
+        <line x1="0" y1="48" x2="70" y2="48" stroke="#14110F" stroke-width="3"/>
+      </svg>
+      <p class="chargement-nom" data-texte="ATHENA.">ATHENA.</p>
+      <div class="barre"><div class="barre-remplie" id="barre"></div></div>
+      <p class="astuce bulle-cadre" id="astuce">Tissage des toiles en cours… <span id="pourcent">0</span>&nbsp;%</p>
+    </div>
   </div>
 
   <header class="nav">
-    <a href="#projets">Projets</a>
-    <a href="#accueil" class="sceau-nav" aria-label="Accueil"><img src="images/logo.png" alt=""></a>
-    <a href="#contact">Contact</a>
+    <a class="nav-logo" href="index.html">ATHENA.</a>
+    <nav class="nav-liens" aria-label="Navigation principale">
+      <a href="projets.html">Projets</a>
+      <a href="a-propos.html">À propos</a>
+      <a href="#contact">Contact</a>
+    </nav>
   </header>
 
-  <main id="accueil">
+  <main>
     <!-- HERO -->
-    <section class="hero conteneur">
-      <div class="hero-texte">
-        <p class="label">( Entrée en scène )</p>
-        <h1>Athena</h1>
-        <p class="accroche">Je crée des univers web et graphiques qu’on a envie de découvrir.</p>
-        <a class="bouton" href="#projets">Lever le rideau</a>
-      </div>
-      <div class="hero-rideau" aria-hidden="true"></div>
-    </section>
+    <section class="hero">
+      <div class="trame trame-hero" aria-hidden="true"></div>
+      <div class="conteneur hero-grille">
+        <div class="hero-texte">
+          <p class="caption">ÉPISODE 01 — LE PORTFOLIO</p>
 
-    <!-- PROLOGUE : survole les mots soulignés pour voir un aperçu -->
-    <section class="prologue conteneur">
-      <p class="label">( Prologue )</p>
-      <p class="intro">Étudiante en BUT MMI, je mêle
-        <span class="mot" tabindex="0" data-img="images/siege-gourmand.jpg" data-alt="Capture du jeu Siège gourmand">développement web</span>,
-        <span class="mot" tabindex="0" data-img="images/feed-insta.jpg" data-alt="Mockup du feed Instagram">design graphique</span> et
-        <span class="mot" tabindex="0" data-img="images/campus-culture.jpg" data-alt="Maquettes de Campus Culture">UX/UI</span>
-        pour raconter des histoires.</p>
-      <p class="label aide">Survole les mots soulignés pour voir le travail</p>
-    </section>
+          <!-- Composant « Nom Spider-Sens » : état Repos / Survol -->
+          <h1 class="spider-nom" tabindex="0">
+            <span class="spider-lignes" aria-hidden="true"></span>
+            <span class="spider-texte" data-texte="ATHENA.">ATHENA.</span>
+          </h1>
 
-    <!-- PROJETS : duplique un <article> pour en ajouter un -->
-    <section id="projets" class="conteneur">
-      <p class="label centre">( Acte I · Les projets )</p>
-      <h2 class="centre">Sur le devant de la scène</h2>
-      <div class="grille">
-        <article class="carte">
-          <a href="#"><!-- remplace # par projet-campus-culture.html -->
-            <img src="images/campus-culture.jpg" alt="Maquettes du projet Campus Culture">
-            <h3>Campus Culture</h3>
-            <p class="label">N° 01 · UX/UI</p>
-          </a>
-        </article>
-        <article class="carte">
-          <a href="#">
-            <img src="images/siege-gourmand.jpg" alt="Capture du jeu Siège gourmand">
-            <h3>Siège gourmand</h3>
-            <p class="label">N° 02 · Web</p>
-          </a>
-        </article>
-        <article class="carte">
-          <a href="#">
-            <img src="images/feed-insta.jpg" alt="Mockup du feed Instagram">
-            <h3>Feed Insta</h3>
-            <p class="label">N° 03 · Graphisme</p>
-          </a>
-        </article>
+          <p class="accroche"><span class="ligne">Je conçois des <mark>sites</mark> et des <mark class="m-cyan">visuels</mark></span><br>
+            <span class="ligne">qui ont <mark class="m-jaune">du caractère.</mark></span></p>
+          <p class="sous-texte">Étudiante en BUT MMI à Vélizy. Web, graphisme, vidéo et 3D, avec un pied dans chaque univers.</p>
+          <div class="cta">
+            <a class="btn-sims" href="projets.html"><span class="pastille"></span>Voir mes projets</a>
+            <a class="btn-sims" href="a-propos.html"><span class="pastille"></span>Qui suis-je ?</a>
+          </div>
+        </div>
+
+        <div class="hero-visuel">
+          <div class="case-photo">
+            <div class="trame" aria-hidden="true"></div>
+            <!-- Remplace par : <img src="images/athena.png" alt="Athena en pose Spider-Man"> -->
+            <p class="placeholder">Ta photo ici (pose Spider-Man, détourée)</p>
+          </div>
+          <p class="bulle-bd">Ta designeuse de quartier !</p>
+        </div>
       </div>
     </section>
 
-    <!-- COULISSES -->
-    <section class="coulisses">
-      <div class="conteneur etroit">
-        <p class="label">( Acte II · Les coulisses )</p>
-        <h2>Derrière le rideau</h2>
-        <p>[Croquis, moodboards, essais : montre comment chaque projet a pris forme.]</p>
+    <!-- BANDEAU DÉFILANT -->
+    <div class="bandeau" aria-hidden="true">
+      <div class="bandeau-piste">
+        <span>WEB</span><i>●</i><span>GRAPHISME</span><i>●</i><span>VIDÉO</span><i>●</i><span>3D</span><i>●</i><span>UX / UI</span><i>●</i>
+        <span>WEB</span><i>●</i><span>GRAPHISME</span><i>●</i><span>VIDÉO</span><i>●</i><span>3D</span><i>●</i><span>UX / UI</span><i>●</i>
+      </div>
+    </div>
+
+    <!-- PROJETS À LA UNE -->
+    <section class="section conteneur">
+      <div class="entete">
+        <div>
+          <p class="kicker">À LA UNE</p>
+          <h2 class="titre-section">MES DERNIÈRES <mark>MISSIONS</mark></h2>
+        </div>
+        <a class="lien-cadre" href="projets.html">Tous les projets →</a>
+      </div>
+
+      <div class="cartes">
+        <article class="carte">
+          <a href="projets.html">
+            <div class="visuel"><div class="trame" aria-hidden="true"></div><span class="tag">SAÉ 301 · Graphisme</span></div>
+            <div class="carte-texte">
+              <h3>FEED INSTA</h3>
+              <p>Un feed Instagram autour d'une marque de citrons bio.</p>
+            </div>
+          </a>
+        </article>
+        <article class="carte">
+          <a href="projets.html">
+            <div class="visuel"><div class="trame" aria-hidden="true"></div><span class="tag">Web · Ajax / PHP</span></div>
+            <div class="carte-texte">
+              <h3>SIÈGE GOURMAND</h3>
+              <p>Un jeu à deux joueurs dans un village, codé en Ajax.</p>
+            </div>
+          </a>
+        </article>
+        <article class="carte">
+          <a href="projets.html">
+            <div class="visuel"><div class="trame" aria-hidden="true"></div><span class="tag">Web · Bootstrap</span></div>
+            <div class="carte-texte">
+              <h3>STUDIO HORIZON</h3>
+              <p>Landing page d'un studio de photographie urbaine.</p>
+            </div>
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <!-- TEASER MULTIVERS -->
+    <section class="teaser">
+      <div class="trame trame-teaser" aria-hidden="true"></div>
+      <div class="conteneur teaser-grille">
+        <div>
+          <p class="caption caption-grande">MEANWHILE IN ANOTHER UNIVERSE…</p>
+          <p class="teaser-texte">…je fais du nail art, de la coiffure et je collectionne les comics. Découvre ma vie hors écran.</p>
+        </div>
+        <a class="btn-sims" href="a-propos.html"><span class="pastille"></span>Changer d’univers →</a>
       </div>
     </section>
   </main>
 
-  <footer id="contact" class="conteneur pied">
-    <span class="label">Paris · <span id="heure">--:--</span></span>
-    <a href="mailto:ton@email.fr">ton@email.fr</a>
+  <footer class="footer" id="contact">
+    <div class="conteneur footer-grille">
+      <a class="footer-logo" href="index.html">ATHENA.</a>
+      <p class="footer-liens">
+        <a href="#">Instagram</a> · <a href="#">LinkedIn</a> · <a href="#">Behance</a> · <a href="mailto:ton@email.fr">Mail</a>
+      </p>
+      <p class="footer-copy">© 2026 — Terre-MMI</p>
+    </div>
   </footer>
 
-  <img class="apercu" id="apercu" alt="">
   <script src="script.js"></script>
 </body>
 </html>
